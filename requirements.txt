@@ -1,0 +1,12 @@
+langchain
+langchain-core
+langchain-community
+ddgs
+python-dotenv
+langchain-text-splitters
+langchain-openai
+langchain-groq
+langchain-google-genai 
+google-generativeai
+langchain-deepseek
+openai
